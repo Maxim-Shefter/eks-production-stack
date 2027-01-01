@@ -1,9 +1,9 @@
 # EKS Production Stack
 
-[![apps](https://github.com/maxyana84-lab/eks-production-stack/actions/workflows/apps.yml/badge.svg)](https://github.com/maxyana84-lab/eks-production-stack/actions/workflows/apps.yml)
-[![charts](https://github.com/maxyana84-lab/eks-production-stack/actions/workflows/charts.yml/badge.svg)](https://github.com/maxyana84-lab/eks-production-stack/actions/workflows/charts.yml)
-[![helmfile](https://github.com/maxyana84-lab/eks-production-stack/actions/workflows/helmfile.yml/badge.svg)](https://github.com/maxyana84-lab/eks-production-stack/actions/workflows/helmfile.yml)
-[![aws](https://github.com/maxyana84-lab/eks-production-stack/actions/workflows/aws.yml/badge.svg)](https://github.com/maxyana84-lab/eks-production-stack/actions/workflows/aws.yml)
+[![apps](https://github.com/Maxim-Shefter/eks-production-stack/actions/workflows/apps.yml/badge.svg)](https://github.com/Maxim-Shefter/eks-production-stack/actions/workflows/apps.yml)
+[![charts](https://github.com/Maxim-Shefter/eks-production-stack/actions/workflows/charts.yml/badge.svg)](https://github.com/Maxim-Shefter/eks-production-stack/actions/workflows/charts.yml)
+[![helmfile](https://github.com/Maxim-Shefter/eks-production-stack/actions/workflows/helmfile.yml/badge.svg)](https://github.com/Maxim-Shefter/eks-production-stack/actions/workflows/helmfile.yml)
+[![aws](https://github.com/Maxim-Shefter/eks-production-stack/actions/workflows/aws.yml/badge.svg)](https://github.com/Maxim-Shefter/eks-production-stack/actions/workflows/aws.yml)
 
 A three-tier application (frontend, backend, PostgreSQL) on EKS. Every service is a Helm chart, and one
 `helmfile.yaml` deploys the whole stack, in dependency order, with one command.

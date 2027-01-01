@@ -87,11 +87,13 @@ jobs:
           registry: ghcr.io
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Lower-case owner (GHCR rejects upper-case names)
+        run: echo "OWNER=${GITHUB_REPOSITORY_OWNER,,}" >> "$GITHUB_ENV"
       - name: Build (and push on main)
         uses: docker/build-push-action@v6
         with:
           context: apps/${{ matrix.app }}
           push: ${{ github.event_name != 'pull_request' }}
           tags: |
-            ghcr.io/${{ github.repository_owner }}/eks-stack-${{ matrix.app }}:latest
-            ghcr.io/${{ github.repository_owner }}/eks-stack-${{ matrix.app }}:${{ github.sha }}
+            ghcr.io/${{ env.OWNER }}/eks-stack-${{ matrix.app }}:latest
+            ghcr.io/${{ env.OWNER }}/eks-stack-${{ matrix.app }}:${{ github.sha }}
