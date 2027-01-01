@@ -1,7 +1,7 @@
 replicaCount: 2            # ignored once the HPA is enabled (the HPA owns the replica count)
 
 image:
-  repository: ghcr.io/maxyana84-lab/eks-stack-frontend
+  repository: ghcr.io/maxim-shefter/eks-stack-frontend
   tag: latest
   pullPolicy: IfNotPresent
 
